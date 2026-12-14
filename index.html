@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pomodoro</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1 class="title">pomodoro</h1>
+      <a href="setting.html" class="btn-settings" aria-label="설정">⚙ 설정</a>
+    </header>
+
+    <section class="timer" aria-label="남은 시간">
+      <p class="timer-label">집중 시간</p>
+      <time id="timer-display" class="timer-display" datetime="PT25M">25:00</time>
+    </section>
+
+    <section class="controls">
+      <button type="button" id="start-btn" class="btn btn-primary">시작</button>
+      <button type="button" id="stop-btn" class="btn">정지</button>
+      <button type="button" id="reset-btn" class="btn">초기화</button>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>

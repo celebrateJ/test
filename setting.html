@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Setting - Pomodoro</title>
+  <link rel="stylesheet" href="setting.css" />
+</head>
+<body>
+  <main class="container">
+    <h3 class="title">Setting</h3>
+
+    <div class="field">
+      <label for="focus-minutes" class="field-label">타이머 시간</label>
+      <div class="field-input">
+        <input
+          type="number"
+          id="focus-minutes"
+          name="focus-minutes"
+          value="25"
+          min="1"
+          max="60"
+          step="1"
+        />
+        <span class="unit">분</span>
+      </div>
+    </div>
+
+    <button type="button" id="save-btn" class="btn-save">설정 완료</button>
+  </main>
+
+  <script src="setting.js"></script>
+</body>
+</html>
